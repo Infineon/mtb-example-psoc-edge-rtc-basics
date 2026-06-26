@@ -18,6 +18,8 @@ In this code example, at device reset, the secured boot process starts from the 
 
 This code example features the RTC resource and one UART resource. The RTC resource provides time and date information, such as second, minute, hour, day of the week, date, month, and year. The time and date information are updated every second with automatic leap-year compensation performed by the RTC hardware block.
 
+> **Note:** The KIT_PSE84_HMI has no internal WCO loaded. Instead, the 32.768 kHz clock is provided directly to its WCO input pin from the MFP pin of the MCP7940N.
+
 The CPU waits for the line feed (LF) or the carriage return (CR) character from the serial terminal. When it is received, the code parses the commands that have been sent:
 
 - If the input command is `1`, it updates the RTC with the new date and time
